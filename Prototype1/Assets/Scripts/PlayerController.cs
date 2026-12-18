@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 public class PlayerController : MonoBehaviour
 {
@@ -11,8 +12,9 @@ public class PlayerController : MonoBehaviour
     // Update is called once per frame
 
     public float speed = 5.0f;
-
     public float turnSpeed;
+
+    public InputAction MoveAction;
     void Update()
     {
         // Move the vehicle forward
